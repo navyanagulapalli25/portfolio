@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #e9aee3;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background: rgb(255, 245, 245);
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        header {
+            text-align: center;
+            background: #791d6b;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background: #a86eca;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: rgb(255, 255, 255);
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .photo {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .photo img {
+            width: 200px;
+            height: 210px;
+            border-radius: 50%;
+            border: 4px solid #701a66;
+            object-fit: cover;
+        }
+
+        h2 {
+            border-bottom: 2px solid #354351;
+            padding-bottom: 5px;
+            color: #72a5d7;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #a054bc;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #9a68ca;
+            color: white;
+        }
+
+        .contact p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- Photo Section -->
+    <section class="photo">
+        <img src="MyPhoto.jpeg" alt="Profile Photo">
+        <h1>Navya Nagulapalli</h1>
+        <h2>ECE Student | AI Enthusiast</h2>
+    </section>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#objective">Objective</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#languages">Languages</a>
+        <a href="#specialization">Specialization</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Objective -->
+    <section id="objective">
+        <h2>Career Objective</h2>
+        <p>
+            To obtain a challenging position in a reputed organization where I can
+            apply my technical knowledge, work on AI-based projects, and grow professionally.
+        </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Percentage</th>
+            </tr>
+            <tr>
+                <td>B.Tech (ECE)</td>
+                <td>KLH University</td>
+                <td>2022–2026</td>
+                <td>90%</td>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Abhyaas Junior College</td>
+                <td>2020–2022</td>
+                <td>98%</td>
+            </tr>
+            <tr>
+                <td>SSC</td>
+                <td>Suryam High School</td>
+                <td>2020</td>
+                <td>100%</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Java, Python, C</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Problem Solving</li>
+            <li>Basic AI & Machine Learning</li>
+        </ul>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages">
+        <h2>Languages Known</h2>
+        <ul>
+            <li>English</li>
+            <li>Telugu</li>
+            <li>Hindi</li>
+        </ul>
+    </section>
+
+    <!-- Specialization -->
+    <section id="specialization">
+        <h2>Specialization</h2>
+        <ul>
+            <li>Artificial Intelligence</li>
+            <li>Web Development</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Portfolio Website using HTML & CSS</li>
+             <li>Mini Project – AI Based Early Disease detector</li>
+            <li>Academic Project – Chatbot-CYBERDOST(Cyber crime prevention assistant)</li>
+            <li>More projects - Ticket Booking System </li>
+        </ul>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <h2>Experience</h2>
+        <ul>
+            <li>Participated in Algomath datathon AI Based Strength Analyzer</li>
+            <li> Machine Learning Model Implementation</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Details</h2>
+        <p>Email: nagualapallinavya778@gmail.com</p>
+        <p>Phone: +91 9505165812</p>
+        <p>Location: Shadnagar, India</p>
+    </section>
+
+</div>
+</body>
+</html>
